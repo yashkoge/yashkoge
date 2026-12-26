@@ -28,5 +28,3 @@
 </p>
 
 <img src="profile/cards/footer.svg" width="100%" alt="$ git push origin main — Everything up-to-date">
-
-> Sample data is shown on the stats, languages and streak cards. The GitHub Actions workflow replaces it with real numbers.
