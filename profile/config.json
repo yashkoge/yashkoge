@@ -1,0 +1,52 @@
+{
+  "username": "yashkoge",
+  "name": "Yash Koge",
+  "headerName": "YASH KOGE",
+  "role": "Computer Science Student focused on C++, Python, DSA and software internships",
+  "location": "Bhopal, India",
+  "about": [
+    { "message": "Building DSABuddy and my portfolio website", "date": "2026-12-26" },
+    { "message": "Learning DSA and problem solving every day", "date": "this week" },
+    { "message": "Completed Cisco C++ and Python Essentials 1", "date": "Oct 2026" },
+    { "message": "Started B.Tech CSE at BIST Bhopal", "date": "2025" }
+  ],
+  "stack": [
+    "C",
+    "C++",
+    "Python",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Git",
+    "GitHub",
+    "LeetCode",
+    "CodeChef",
+    "HackerRank",
+    "GeeksforGeeks",
+    "DSA",
+    "Problem Solving",
+    "AI Coding Tools"
+  ],
+  "projects": [
+    {
+      "name": "Portfolio Website",
+      "description": "A one-page site that shows my skills, certificates and coding profiles to recruiters.",
+      "language": "HTML",
+      "tags": ["CSS", "JavaScript", "Live"],
+      "url": "https://yash-koge-portfolio-v63s7s.freebuff.site"
+    },
+    {
+      "name": "Programming Practice Set",
+      "description": "Small programs that turn each course topic into working code.",
+      "language": "C++",
+      "tags": ["C", "C++", "Python", "DSA"],
+      "url": "https://github.com/yashkoge"
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/yashkoge" },
+    { "label": "LinkedIn", "icon": "link", "url": "https://www.linkedin.com/in/yash-koge-721a702a0" },
+    { "label": "Email", "icon": "mail", "url": "mailto:yashkogekoge@gmail.com" },
+    { "label": "LeetCode", "icon": "leetcode", "url": "https://leetcode.com/u/U9LcGB0uCK/" }
+  ]
+}
